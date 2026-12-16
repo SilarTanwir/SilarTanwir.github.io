@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanwir Silar</title>
+<meta name="theme-color" content="#0f1b2d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tanwir Silar · Quantitative Researcher">
+<meta property="og:description" content="University of Chicago MS in Financial Mathematics. Previously BNP Paribas and Goldman Sachs Asset Management. Research on forecasting earnings surprises with tabular foundation models.">
+<meta property="og:url" content="https://silartanwir.github.io/">
+<meta property="og:image" content="https://silartanwir.github.io/assets/headshot.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b2d'/%3E%3Ctext x='32' y='42' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%233cc6cf' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://silartanwir.github.io/">
+<meta name="description" content="Tanwir Silar: quantitative researcher. MS in Financial Mathematics, University of Chicago. Previously BNP Paribas and Goldman Sachs Asset Management.">
+<style>
+  :root {
+    --bg: #f6f8fb; --surface: #ffffff; --ink: #0f1b2d; --muted: #556275;
+    --line: #dfe5ee; --accent: #0e7c86; --accent-ink: #ffffff; --accent-soft: #e6f4f5;
+    --navy: #0f1b2d; --hero-ink: #eef3f9; --hero-muted: #a9b6c8;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1220; --surface: #121b2c; --ink: #e6edf6; --muted: #9aa8bc;
+            --line: #233047; --accent: #3cc6cf; --accent-ink: #0b1220; --accent-soft: #11303a;
+            --navy: #0f1b2d; }
+    header.hero { border-bottom: 1px solid var(--line); }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16.5px/1.6 var(--sans); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  nav { position: sticky; top: 0; z-index: 10; background: var(--navy); border-bottom: 1px solid #1b2c45; }
+  nav .cv { color: #0b1220; background: #3cc6cf; padding: 5px 12px; border-radius: 6px; font-weight: 600; }
+  nav ul a.cv:hover { color: #0b1220; background: #5fd3da; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 56px; }
+  nav .name { font-weight: 700; color: var(--hero-ink); text-decoration: none; letter-spacing: .01em; }
+  nav ul { display: flex; align-items: center; gap: 22px; list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+  nav ul a { color: var(--hero-muted); text-decoration: none; }
+  nav ul a:hover { color: #fff; }
+
+  header.hero { background: var(--navy); color: var(--hero-ink); padding: 52px 0 48px; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 240px; gap: 48px; align-items: center; }
+  .eyebrow { font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: #5fd3da; font-weight: 600; }
+  h1 { font-size: clamp(40px, 6vw, 58px); line-height: 1.05; margin: 18px 0 8px; font-weight: 750; letter-spacing: -.02em; }
+  .status { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; color: #c9f1f3;
+            background: rgba(60,198,207,.12); border: 1px solid rgba(60,198,207,.35); padding: 5px 12px; border-radius: 999px; }
+  .status .dot { width: 8px; height: 8px; border-radius: 50%; background: #3cc6cf; box-shadow: 0 0 0 3px rgba(60,198,207,.25); }
+  .role-line { font-size: 20px; color: #5fd3da; font-weight: 600; margin: 0 0 2px; }
+  .degree { font-size: 15.5px; color: var(--hero-ink); margin: 0 0 18px; opacity: .9; }
+  .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin: 40px 0 0; border-top: 1px solid #22385a; }
+  .metrics div { padding: 22px 20px 0 0; }
+  .metrics dt { white-space: nowrap; font-size: 26px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
+  .metrics dd { margin: 4px 0 0; font-size: 13.5px; color: var(--hero-muted); line-height: 1.45; }
+  .lede { font-size: 19px; color: var(--hero-muted); max-width: 600px; margin: 0 0 28px; }
+  .lede strong { color: var(--hero-ink); font-weight: 600; }
+  .headshot { width: 240px; height: 300px; object-fit: cover; object-position: center 20%; border-radius: 14px;
+              border: 3px solid #1e3350; box-shadow: 0 18px 40px rgba(0,0,0,.35); }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: 8px; text-decoration: none; font-size: 15px; font-weight: 500;
+         border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .hero .btn:not(.primary) { background: transparent; border-color: #2c4262; color: var(--hero-ink); }
+  .hero .btn:not(.primary):hover { border-color: #5fd3da; }
+  .hero .btn.primary { background: #3cc6cf; border-color: #3cc6cf; color: #0b1220; }
+
+  section { padding: 58px 0; }
+  section + section { border-top: 1px solid var(--line); }
+  h2 { font-size: 28px; margin: 0 0 6px; font-weight: 700; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0 0 30px; }
+  h3 { font-size: 18.5px; margin: 0 0 4px; font-weight: 650; }
+
+  /* Timeline (experience, education) */
+  .entry { display: grid; grid-template-columns: 180px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .entry:last-child { border-bottom: 0; }
+  .when { color: var(--muted); font-size: 14.5px; padding-top: 2px; }
+  .when b { display: block; color: var(--ink); font-weight: 600; }
+  .role { color: var(--accent); font-weight: 600; font-size: 15.5px; margin-bottom: 8px; }
+  .entry ul { margin: 0; padding-left: 18px; }
+  .entry li { margin-bottom: 6px; }
+  .entry li b { font-weight: 650; }
+  .when b { font-size: 16px; }
+  .entry p { margin: 0 0 6px; }
+
+  /* Featured research */
+  .feature { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 12px; padding: 32px; }
+  .feature .meta { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+  .feature p { margin: 0 0 16px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 24px 0; }
+  .stat { background: var(--accent-soft); border-radius: 10px; padding: 16px; }
+  .stat b { display: block; font-size: 26px; color: var(--accent); line-height: 1.15; font-weight: 700; }
+  .stat span { font-size: 14px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0 20px; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { font-weight: 600; color: var(--muted); font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; }
+  td.num, th.num { text-align: right; }
+  tr.top td { font-weight: 700; color: var(--accent); }
+  table.bars td:first-child { width: 28%; white-space: nowrap; }
+  table.bars td:not(:first-child) { width: 36%; }
+  table.bars td:not(:first-child) { position: relative; }
+  .cell { display: flex; align-items: center; gap: 8px; }
+  .bar { flex: 0 0 auto; height: 10px; border-radius: 3px; background: #b9c4d3; width: calc((100% - 56px) * var(--w)); }
+  tr.top .bar { background: var(--accent); }
+  .v { font-variant-numeric: tabular-nums; font-size: 14px; }
+  @media (prefers-color-scheme: dark) { .bar { background: #3a4a63; } }
+  .callout { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 10px 10px 0; padding: 14px 18px; margin: 0 0 20px; }
+  ul.findings { padding-left: 20px; margin: 0 0 16px; }
+  ul.findings li { margin-bottom: 8px; }
+  .note { font-size: 14px; color: var(--muted); }
+
+  /* Project cards */
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+  .card .tag { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 8px; }
+  .kpi { margin: 0 0 10px; padding-left: 12px; border-left: 3px solid var(--accent); }
+  .kpi b { display: block; font-size: 24px; font-weight: 700; color: var(--ink); letter-spacing: -.01em; line-height: 1.2; }
+  .kpi span { font-size: 13.5px; color: var(--muted); }
+  .card .dates { color: var(--muted); font-weight: 500; letter-spacing: .04em; }
+  .card h3 { margin-bottom: 10px; }
+  .card p { margin: 0 0 14px; color: var(--muted); font-size: 15.5px; flex: 1; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chip { font: 12.5px var(--mono); padding: 3px 8px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+  .card a.more { font-size: 15px; font-weight: 500; }
+
+  .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .skills h3 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 10px; }
+  .skills ul { list-style: none; padding: 0; margin: 0; }
+  .skills li { padding: 3px 0; }
+  .interests { margin: 28px 0 0; color: var(--muted); }
+  .interests b { color: var(--ink); font-weight: 600; }
+
+  .contact { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .contact a { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px;
+               text-decoration: none; color: var(--ink); }
+  .contact a:hover { border-color: var(--accent); }
+  .contact span { display: block; font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 4px; }
+
+  .skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #000; padding: 8px 12px; z-index: 100; border-radius: 6px; }
+  .skip:focus { left: 8px; }
+  a:focus-visible, .btn:focus-visible { outline: 2px solid #3cc6cf; outline-offset: 3px; border-radius: 6px; }
+  .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  footer { padding: 32px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+
+  @media print {
+    nav, .skip, .links, .headshot, footer .foot span:last-child { display: none !important; }
+    body { background: #fff; color: #000; font-size: 11pt; }
+    header.hero { background: #fff; color: #000; padding: 0 0 12px; border: 0; }
+    .hero-grid { display: block; }
+    .status, .role-line, .degree, .lede, .metrics dt, .metrics dd { color: #000 !important; background: none !important; border-color: #ccc !important; }
+    section { padding: 18px 0; break-inside: avoid-page; }
+    .card, .feature, .entry { break-inside: avoid; }
+    a { color: #000; }
+  }
+
+  @media (max-width: 760px) {
+    nav .wrap { flex-direction: column; align-items: flex-start; justify-content: center; height: auto; padding-top: 10px; padding-bottom: 10px; gap: 6px; }
+    nav ul { gap: 8px 14px; flex-wrap: wrap; width: 100%; font-size: 13.5px; }
+    .metrics { grid-template-columns: 1fr 1fr; }
+    .metrics div { padding-bottom: 6px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 22px; }
+    .headshot { order: -1; width: 112px; height: 112px; border-radius: 50%; object-position: center 18%; border-width: 2px; }
+    .status { font-size: 12.5px; }
+    .hero .btn { padding: 7px 10px; font-size: 13.5px; }
+    .links { gap: 7px; }
+    table.bars th { font-size: 11px; letter-spacing: .03em; }
+    table.bars td, table.bars th { padding: 7px 4px; }
+    table.bars td:first-child { width: 30%; white-space: normal; font-size: 13.5px; }
+    .bar { height: 8px; width: calc((100% - 46px) * var(--w)); }
+    .cell { gap: 5px; }
+    .v { font-size: 12.5px; }
+    .stat b { font-size: 18px; }
+    section { padding: 48px 0; }
+    .grid, .skills, .contact { grid-template-columns: 1fr; }
+    .stats { gap: 8px; }
+    .stat { padding: 10px; }
+    .stat span { font-size: 12px; line-height: 1.35; display: block; }
+    .entry { grid-template-columns: 1fr; gap: 6px; }
+    .feature { padding: 22px; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav><div class="wrap">
+  <a class="name" href="#">Tanwir Silar</a>
+  <ul>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a class="cv" href="assets/Tanwir_Silar_Resume.pdf" target="_blank" rel="noopener">Résumé</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="status"><span class="dot"></span>Graduating December 2026 · Open to full-time quant research &amp; trading roles</div>
+      <h1>Tanwir Silar</h1>
+      <p class="role-line">Quantitative Researcher</p>
+      <p class="degree">University of Chicago · Master of Science in Financial Mathematics</p>
+      <p class="lede">I build systematic signals for rates, FX and equities, and test them the honest way: walk-forward, point-in-time, out of sample. Previously at <strong>BNP Paribas</strong> and <strong>Goldman Sachs Asset Management</strong>.</p>
+      <div class="links">
+        <a class="btn primary" href="assets/Tanwir_Silar_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a>
+        <a class="btn" href="mailto:tanwirsilaruchicago@gmail.com">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/tanwir-silar" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/SilarTanwir" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <img class="headshot" src="assets/headshot.jpg" alt="Portrait of Tanwir Silar">
+  </div>
+  <div class="wrap">
+    <dl class="metrics">
+      <div><dt>+0.43</dt><dd>net Sharpe, CAD 30s10s swap signal (BNP Paribas)</dd></div>
+      <div><dt>34% → 15%</dt><dd>backtested max drawdown, EM rates &amp; FX portfolio (GSAM)</dd></div>
+      <div><dt>$2bn</dt><dd>fixed income holdings covered by my factor research</dd></div>
+      <div><dt>4.0 / 4.0</dt><dd>GPA, UChicago Financial Mathematics</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="sub">Systematic research across rates, FX and equity derivatives.</p>
+
+  <div class="entry">
+    <div class="when"><b>BNP Paribas</b>New York, NY<br>Jun 2026 – Aug 2026</div>
+    <div>
+      <div class="role">Quantitative Research &amp; Trading Intern</div>
+      <ul>
+        <li>Designed a 30s10s CAD swap mean-reversion signal with a <b>+0.43 net Sharpe</b>, validated across the 2022–2026 rate regimes.</li>
+        <li>Built a relative-value system for global rate futures across <b>five markets</b> (SOFR, SONIA, EURIBOR, CORRA, AONIA).</li>
+        <li>Designed and pitched a zero-cost SPX put-spread collar for the November 2026 US election.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when"><b>Goldman Sachs Asset Management</b>Bengaluru, India<br>Jun 2022 – Apr 2025</div>
+    <div>
+      <div class="role">Quantitative Strategist</div>
+      <ul>
+        <li>Constructed a GBI-EM-style rates and FX portfolio across <b>10 emerging markets</b>; cut backtested max drawdown from <b>34% to 15%</b> and won PM Committee approval.</li>
+        <li>Researched factors for three systematic strategies (FX volatility selling, EM long end, EM front end) on <b>$2bn</b> of fixed income holdings under an 8 bps risk budget.</li>
+        <li>Proposed a carry-adjusted momentum factor, approved on walk-forward backtests showing a signal orthogonal to carry.</li>
+        <li>Owned P&amp;L attribution, greeks decomposition and rebalancing reports for the FX Volatility Risk Premium strategy.</li>
+        <li>Built a <b>20-factor</b> macro monitor and yield-curve dashboards adopted by the EM desk.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Featured research</h2>
+  <p class="sub">UChicago project lab with Yhat Labs · Oct – Dec 2026</p>
+
+  <article class="feature">
+    <h3>Can a model beat Wall Street's consensus at forecasting earnings surprises?</h3>
+    <div class="meta">Python · polars · LightGBM · tabular foundation models · I/B/E/S</div>
+
+    <p>We forecast the gap between what US companies report (EPS and revenue) and the analyst consensus just before the report, against a strict benchmark: "the consensus is right." Yhat Labs' tabular foundation model, ChakraTab, went head to head with classical models (elastic net, LightGBM) and two open-weight foundation models (TabICL, TabDPT), all scored by the same code on the same events.</p>
+
+    <div class="stats">
+      <div class="stat"><b>~56,000</b><span>US earnings announcements</span></div>
+      <div class="stat"><b>13 quarters</b><span>of walk-forward testing, 2023 to 2026</span></div>
+      <div class="stat"><b>0 / 129</b><span>features changed in the look-ahead audit</span></div>
+    </div>
+
+    <p><strong>Share of the consensus's squared error removed</strong> (out-of-sample R² against a zero surprise, walk-forward):</p>
+    <table class="bars">
+      <thead><tr><th>Model</th><th>Revenue surprise</th><th>EPS surprise</th></tr></thead>
+      <tbody>
+        <tr class="top"><td>ChakraTab</td><td><div class="cell"><span class="bar" style="--w:0.88"></span><span class="v">17.5%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.89"></span><span class="v">6.2%</span></div></td></tr>
+        <tr><td>LightGBM</td><td><div class="cell"><span class="bar" style="--w:0.86"></span><span class="v">17.1%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.56"></span><span class="v">3.9%</span></div></td></tr>
+        <tr><td>TabICL (open)</td><td><div class="cell"><span class="bar" style="--w:0.82"></span><span class="v">16.4%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.61"></span><span class="v">4.3%</span></div></td></tr>
+        <tr><td>TabDPT (open)</td><td><div class="cell"><span class="bar" style="--w:0.82"></span><span class="v">16.4%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.61"></span><span class="v">4.3%</span></div></td></tr>
+        <tr><td>Elastic net</td><td><div class="cell"><span class="bar" style="--w:0.78"></span><span class="v">15.7%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.63"></span><span class="v">4.4%</span></div></td></tr>
+        <tr><td>Persistence</td><td><div class="cell"><span class="bar" style="--w:0.52"></span><span class="v">10.4%</span></div></td><td><div class="cell"><span class="bar" style="--w:0.29"></span><span class="v">2.0%</span></div></td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:-12px">Bars start at zero and are drawn to scale within each column.</p>
+
+    <div class="callout"><b>Sealed final exam.</b> Two later quarters (about 5,600 announcements) stayed locked until every modelling choice was frozen and pre-registered. Opened once: ChakraTab came first again, removing <b>19.5%</b> of the consensus error on revenue and <b>8.6%</b> on EPS.</div>
+    <ul class="findings">
+      <li><strong>Revenue surprises are forecastable; EPS surprises only barely.</strong> ChakraTab ranked first on both and beat the consensus in all 13 quarters.</li>
+      <li><strong>Better inputs mattered as much as the model.</strong> Weighting individual analysts by track record and freshness lifted every model we tried it on.</li>
+      <li><strong>Foundation models shine when data is scarce.</strong> With 500 training rows on revenue, ChakraTab scored 12.7% and LightGBM 4.2%.</li>
+      <li><strong>The price reaction was not forecastable.</strong> The actual surprise explains about 7% of the overnight gap; our forecast of it, essentially none.</li>
+    </ul>
+    <p class="note">This measures forecast accuracy, not trading P&amp;L. Yhat Labs builds ChakraTab and collaborated on the project. Code and data are private under the data licence.</p>
+  </article>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <p class="sub">UChicago project labs, coursework and independent work.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="tag">Project lab · All Options <span class="dates">· Apr 2026 – Jun 2026</span></div>
+      <h3>Microprice and trade-direction modelling</h3>
+      <div class="kpi"><b>15–18%</b><span>lower microprice pricing error vs. mid-price</span></div>
+      <p>Across 47 US equities, a microprice model beat the mid-price and lifted trade-direction accuracy by 6.4–7.1 points out of sample, including the 2020-03-11 COVID stress day. Four microstructure regimes and a search over 210 interaction terms raised CV AUC from 0.608 to 0.657.</p>
+      <div class="chips"><span class="chip">market microstructure</span><span class="chip">classification</span><span class="chip">clustering</span></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">Project lab · Daiwa Securities <span class="dates">· Sep 2025 – Dec 2025</span></div>
+      <h3>Volume forecasting for VWAP execution</h3>
+      <div class="kpi"><b>4.5 bps</b><span>VWAP tracking error, vs. 7.2 for XGBoost</span></div>
+      <p>DeepLOBV, a CNN-LSTM volume model derived from DeepLOB, beat XGBoost (7.2 bps) and OLS (11.0 bps) on Japanese equities. Pooled cross-sectional training beat per-stock models in walk-forward tests.</p>
+      <div class="chips"><span class="chip">PyTorch</span><span class="chip">CNN-LSTM</span><span class="chip">XGBoost</span></div>
+    </div>
+
+    <div class="card">
+      <div class="tag">FINM 37000 · Futures &amp; Derivatives <span class="dates">· Autumn 2026</span></div>
+      <h3>The variance risk premium in E-mini S&amp;P 500 options</h3>
+      <div class="kpi"><b>17.9% vs 15.7%</b><span>implied vs. realized volatility</span></div>
+      <p>Three years of CME data, measuring the premium two independent ways. The premium is real but sits in the skew: delta-hedged near-the-money options earn about nothing, and a monthly short straddle lost money after costs.</p>
+      <div class="chips"><span class="chip">Databento</span><span class="chip">Newey–West</span><span class="chip">delta hedging</span></div>
+      <a class="more" href="https://github.com/SilarTanwir/FINM37000_GROUP5" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+
+    <div class="card">
+      <div class="tag">Machine learning <span class="dates">· 2026</span></div>
+      <h3>GPT built from scratch</h3>
+      <div class="kpi"><b>0 → GPT</b><span>every layer written by hand</span></div>
+      <p>Backpropagation and MLPs, self-attention, multi-head and grouped-query attention, RMS and layer norm, a BPE tokenizer, a KV cache, a training loop and text generation: all implemented from first principles.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">transformers</span><span class="chip">PyTorch</span></div>
+      <a class="more" href="https://github.com/SilarTanwir/neetcode-gpt" target="_blank" rel="noopener">View on GitHub →</a>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p class="sub">Graduating December 2026.</p>
+
+  <div class="entry">
+    <div class="when"><b>University of Chicago</b>Chicago, IL<br>Expected Dec 2026</div>
+    <div>
+      <div class="role">Master of Science in Financial Mathematics · GPA 4.0/4.0</div>
+      <p>Quantitative Trading Strategies, Portfolio Theory &amp; Risk Management, Time Series Analysis, Modern Methods in Applied Statistics, Fixed Income, Futures and Related Derivatives, Generative and Agentic AI.</p>
+    </div>
+  </div>
+
+  <div class="entry">
+    <div class="when"><b>IIT Roorkee</b>Roorkee, India</div>
+    <div>
+      <div class="role">Bachelor of Technology, Mechanical Engineering · GPA 3.7/4.0</div>
+      <p>Captain of a 15-member autonomous underwater vehicle team across four disciplines at a national competition.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Passed Level II of the CFA<sup>®</sup> Program.</p>
+  <div class="skills">
+    <div><h3>Quant methods</h3><ul>
+      <li>Factor research and portfolio construction (MVO)</li><li>Walk-forward and point-in-time testing</li>
+      <li>PCA, regularized regression, gradient boosting</li><li>Deep learning and tabular foundation models</li></ul></div>
+    <div><h3>Markets</h3><ul>
+      <li>EM rates and FX</li><li>Rates futures and swap curves</li>
+      <li>Options, volatility and greeks</li><li>Earnings and analyst data</li></ul></div>
+    <div><h3>Tools</h3><ul>
+      <li>Python: pandas, NumPy, polars, scikit-learn, PyTorch</li><li>SQL, C/C++, R</li>
+      <li>Git, Jupyter, Bloomberg, WRDS</li></ul></div>
+  </div>
+  <p class="interests"><b>Outside work:</b> chess, card and board games, badminton, volleyball and hiking.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="sub">Based in Chicago. Open to quantitative research and trading roles.</p>
+  <div class="contact">
+    <a href="mailto:tanwirsilaruchicago@gmail.com"><span>Email</span>tanwirsilaruchicago@gmail.com</a>
+    <a href="tel:+13126564150"><span>Phone</span>+1 (312) 656-4150</a>
+    <a href="https://www.linkedin.com/in/tanwir-silar" target="_blank" rel="noopener"><span>LinkedIn</span>linkedin.com/in/tanwir-silar</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap foot">
+  <span>© 2026 Tanwir Silar · Last updated December 2026</span>
+  <span><a href="assets/Tanwir_Silar_Resume.pdf" target="_blank" rel="noopener">Résumé</a> · <a href="mailto:tanwirsilaruchicago@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/tanwir-silar" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/SilarTanwir" target="_blank" rel="noopener">GitHub</a></span>
+</div></footer>
+
+</body>
+</html>
